@@ -1,0 +1,5 @@
+﻿APP_ENV=local
+APP_DEBUG=true
+APP_KEY=base64:Sv2jQ1Zw9eL0XvNq8bFJgZ1m5x7tGnUyH3oV5T9R
+
+JWT_SECRET=your_jwt_secret_here

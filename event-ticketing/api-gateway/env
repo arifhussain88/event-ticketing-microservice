@@ -1,0 +1,6 @@
+﻿APP_KEY=base64:yourBase64EncodedAppKey
+JWT_SECRET=superSecret123
+USER_SERVICE_URL=http://localhost:8001
+EVENT_SERVICE_URL=http://localhost:8002
+BOOKING_SERVICE_URL=http://localhost:8003
+TICKET_SERVICE_URL=http://localhost:8004
